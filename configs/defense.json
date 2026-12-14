@@ -1,0 +1,22 @@
+{
+  "_comentario": "Configuración de la VM2. Ajuste interfaz y MAC/IP del servidor autorizado a su laboratorio. Los valores omitidos usan los de config.py.",
+  "lab": {
+    "interface": "enp0s3",
+    "authorized_servers": [{"mac": "08:00:27:aa:00:01", "ip": "10.10.0.1"}],
+    "authorized_routers": ["10.10.0.1"],
+    "allowed_route_networks": ["10.0.0.0/8", "172.16.0.0/12", "192.168.0.0/16"],
+    "protected_ips": ["10.10.0.1"],
+    "protected_macs": ["08:00:27:aa:00:01"],
+    "vpn_iface": "wg0",
+    "vpn_endpoint_ip": "10.10.0.1",
+    "vpn_endpoint_port": 51820,
+    "vpn_probe_ip": "198.51.100.10",
+    "trace_port": 5599,
+    "trace_token": ""
+  },
+  "window": {"seconds": 1.0, "grace_s": 0.25},
+  "monitor": {"z_threshold": 4.0},
+  "anomaly": {"contamination": 0.01},
+  "decision": {"observe_threshold": 2.0, "confirm_threshold": 4.0},
+  "mitigation": {"enforce": false, "block_ttl": "10m", "cooldown_s": 20.0}
+}

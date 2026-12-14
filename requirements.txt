@@ -1,0 +1,8 @@
+# Dependencias del sistema defensivo (Python 3.10 o superior)
+numpy>=1.24
+scikit-learn>=1.3        # Isolation Forest (incluye joblib)
+scapy>=2.5               # captura en vivo (solo VM2); requiere libpcap/tcpdump instalado en el sistema
+
+# Opcionales para la quinta entrega (gráficas y tablas); no las necesita el sistema para ejecutarse
+# pandas>=2.0
+# matplotlib>=3.7
